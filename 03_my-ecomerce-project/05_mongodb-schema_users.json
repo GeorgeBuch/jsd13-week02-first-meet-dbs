@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "u001",
+    "fullname": "สมชาย ใจดี",
+    "email": "somchai@example.com",
+    "password": "123456",
+    "role": "customer"
+  },
+  {
+    "_id": "u002",
+    "fullname": "สมหญิง สุขใจ",
+    "email": "somying@example.com",
+    "password": "123456",
+    "role": "customer"
+  }
+]
