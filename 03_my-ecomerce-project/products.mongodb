@@ -1,0 +1,24 @@
+db.products.insertMany([
+  {
+    "_id": "p001",
+    "name": "Essential Oversized Tee",
+    "category": "T-Shirt",
+    "price": 390,
+    "stock": 30
+  },
+  {
+    "_id": "p002",
+    "name": "Cargo Pants",
+    "category": "Pants",
+    "price": 790,
+    "stock": 15
+  },
+  {
+    "_id": "p003",
+    "name": "Classic Hoodie",
+    "category": "Hoodie",
+    "price": 890,
+    "stock": 20
+  }
+]);
+db.products.find({})
